@@ -112,7 +112,7 @@ The report ends with a short study of how these layers are made, based on the IH
 ```
 nmos-layout/
 ├── README.md
-├── LICENSE
+├── LICENSE-CC-BY-4.0
 ├── report/
 │   └── nmos-layout-report.pdf
 └── media/       figures used in this page
